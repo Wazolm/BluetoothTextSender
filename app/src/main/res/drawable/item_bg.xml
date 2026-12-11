@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 选中时的背景 -->
+    <item android:state_activated="true" android:drawable="@color/item_selected_bg" />
+    <!-- 默认背景（透明，也就是原本的白底） -->
+    <item android:drawable="@android:color/transparent" />
+</selector>

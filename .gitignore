@@ -1,0 +1,33 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# 编译输出产物
+/build
+/app/build
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# 本地IDE与构建配置
+.idea/
+.gradle/
+local.properties
+*.iml
+
+# 系统临时文件
+.DS_Store
+Thumbs.db

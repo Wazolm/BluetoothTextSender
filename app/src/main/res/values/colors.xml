@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 选中时的背景色（深蓝色，你也可以换成自己喜欢的深色） -->
+    <color name="item_selected_bg">#3F51B5</color>
+
+    <!-- 未选中时的文字颜色 -->
+    <color name="text_name_normal">#000000</color>
+    <color name="text_address_normal">#666666</color>
+
+    <!-- 选中时的文字颜色（变成亮色，对比更明显） -->
+    <color name="text_name_selected">#FFFFFF</color>
+    <color name="text_address_selected">#B3E5FC</color> <!-- 浅蓝色 -->
+
+    <!-- 主题蓝色系 -->
+    <color name="blue_primary">#3F51B5</color>
+    <color name="blue_dark">#303F9F</color>
+    <color name="blue_light">#C5CAE9</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

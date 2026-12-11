@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 当条目被选中(activated)时，使用白色 -->
+    <item android:state_activated="true" android:color="@color/text_name_selected" />
+    <!-- 默认状态，使用黑色 -->
+    <item android:color="@color/text_name_normal" />
+</selector>

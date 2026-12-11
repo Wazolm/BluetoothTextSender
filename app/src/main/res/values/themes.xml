@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.BluetoothTextSender" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- 自定义主色调为蓝色 -->
+        <item name="colorPrimary">@color/blue_primary</item>
+        <item name="colorPrimaryContainer">@color/blue_light</item>
+        <item name="colorOnPrimaryContainer">@color/blue_dark</item>
+
+        <!-- 修改状态栏颜色和图标颜色 -->
+        <item name="android:statusBarColor">@color/blue_dark</item>
+        <!-- 将状态栏图标设为白色 (false 表示不使用浅色图标) -->
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.BluetoothTextSender" parent="Base.Theme.BluetoothTextSender" />
+</resources>
