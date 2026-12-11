@@ -1,7 +1,13 @@
-<resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
+<resources>
+    <!-- 深色模式下的主题 -->
     <style name="Base.Theme.BluetoothTextSender" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your dark theme here. -->
-        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+        <!-- 强制指定深色模式下的主色调（稍微亮一点的蓝色，保证对比度） -->
+        <item name="colorPrimary">#5C6BC0</item>
+
+        <!-- 状态栏颜色，深色模式下用黑色或深蓝色 -->
+        <item name="android:statusBarColor">#1A1A1A</item>
+
+        <!-- 保证状态栏图标是白色的 -->
+        <item name="android:windowLightStatusBar">false</item>
     </style>
 </resources>

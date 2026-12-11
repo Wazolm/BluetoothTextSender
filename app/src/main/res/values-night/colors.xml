@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 深色模式下的未选中文字颜色 -->
+    <color name="text_name_normal">#FFFFFF</color> <!-- 白色 -->
+    <color name="text_address_normal">#AAAAAA</color> <!-- 浅灰色 -->
+
+    <!-- 深色模式下的选中背景，可以稍微暗一点，或者保持原来的蓝色 -->
+    <color name="item_selected_bg">#2A3B8F</color> <!-- 偏暗的深蓝色 -->
+</resources>
