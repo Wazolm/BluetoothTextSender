@@ -1,8 +1,8 @@
 # BluetoothTextSender (BTS)
 
-一款极简、高效的 Android 蓝牙文本发送工具。通过经典蓝牙 (SPP) 协议，将手机上的文本快速发送至电脑端。完美适配 Android 11 及以上系统。
+一款极简、高效的 Android 蓝牙文本发送工具。通过经典蓝牙 (SPP) 协议，将手机上的文本快速发送至电脑端。适配 Android 11 及以上系统。
 
-搭配配套的 Windows 接收端 [BluetoothTextReceiver (BTR)] 使用效果最佳。
+搭配配套的 Windows 接收端 [BluetoothTextReceiver (BTR)] 使用。
 
 ## 功能特性
 
@@ -33,7 +33,7 @@
 
 ## 相关项目
 
-- BluetoothTextReceiver (BTR) - 配套的 Windows 桌面端接收软件 (C# / .NET)。
+- [BluetoothTextReceiver (BTR)](https://github.com/Wazolm/BluetoothTextReceiver) - 配套的 Windows 桌面端接收软件 (C# / .NET)。
 
 ## 开源协议
 
